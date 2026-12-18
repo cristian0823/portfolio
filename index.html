@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cristian James T. Alfonso | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #0b1120; color: #f1f5f9; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-sky-500 selection:text-white">
+
+  <!-- Navbar (no brand header text) -->
+  <header class="sticky top-0 z-40 border-b border-slate-800 bg-slate-950/80 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-end px-6 py-4">
+      <nav class="flex flex-wrap gap-6 text-sm text-slate-300">
+        <a href="#projects" class="hover:text-sky-400">Projects</a>
+        <a href="#certifications" class="hover:text-sky-400">Certifications</a>
+        <a href="#skills" class="hover:text-sky-400">Skills</a>
+        <a href="#education" class="hover:text-sky-400">Education</a>
+        <a href="#contact" class="hover:text-sky-400">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="mx-auto max-w-6xl px-6 py-14 space-y-24">
+
+    <!-- Hero -->
+    <section class="space-y-5 max-w-3xl">
+      <span class="inline-block rounded-full border border-sky-500/40 bg-sky-500/10 px-3 py-1 text-xs font-medium text-sky-300">
+        BS Information Technology &bull; Class of 2027
+      </span>
+      <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
+        Cristian James T. Alfonso
+      </h1>
+      <p class="text-lg text-slate-300">
+        Lead Programmer &amp; Aspiring Cybersecurity / Full-Stack Developer building secure, real-world web systems.
+      </p>
+      <p class="text-sm text-slate-400">
+        BS in Information Technology student at STI College, Philippines focused on web-based asset management, databases, cloud foundations, and practical security.
+      </p>
+      <div class="flex flex-wrap gap-3 pt-2">
+        <a href="#projects" class="rounded-lg bg-sky-500 px-5 py-2.5 text-sm font-semibold text-slate-950 hover:bg-sky-400">View Featured Project</a>
+        <a href="#contact" class="rounded-lg border border-slate-700 px-5 py-2.5 text-sm font-semibold text-slate-200 hover:border-sky-400 hover:text-sky-400">Contact Me</a>
+      </div>
+    </section>
+
+    <!-- Featured Project -->
+    <section id="projects" class="space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 class="text-2xl font-bold text-white">Featured Project</h2>
+          <p class="text-sm text-slate-400">Lead Programmer &bull; Web-Based Asset Management System</p>
+        </div>
+        <a href="https://barangaystalucia.com/" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-sky-500/40 bg-sky-500/10 px-4 py-2 text-xs font-semibold text-sky-300 hover:bg-sky-500/20">
+          Visit Live Site: barangaystalucia.com &#8599;
+        </a>
+      </div>
+
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 space-y-6">
+        <div class="grid gap-6 md:grid-cols-3">
+          <div class="space-y-1">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-sky-400">Problem</h3>
+            <p class="text-sm text-slate-300">Manual tracking of barangay facility bookings, equipment borrowing, and resident concerns led to scheduling conflicts and slow updates.</p>
+          </div>
+          <div class="space-y-1">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-sky-400">Solution</h3>
+            <p class="text-sm text-slate-300">A centralized community services portal enabling online reservations, inventory borrowing, and structured concern reporting for Barangay Sta. Lucia.</p>
+          </div>
+          <div class="space-y-1">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-sky-400">Tech Stack</h3>
+            <p class="text-sm text-slate-300">HTML, CSS, JavaScript, Supabase, PostgreSQL, Cloudflare, cPanel Hosting</p>
+          </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="flex flex-wrap gap-2 border-b border-slate-800 pb-3">
+          <button type="button" onclick="selectTab(0)" class="tab-btn rounded-lg bg-sky-500 px-3.5 py-1.5 text-xs font-semibold text-slate-950">1. Public Portal</button>
+          <button type="button" onclick="selectTab(1)" class="tab-btn rounded-lg bg-slate-800 px-3.5 py-1.5 text-xs font-semibold text-slate-300 hover:bg-slate-700">2. Facility Reservation</button>
+          <button type="button" onclick="selectTab(2)" class="tab-btn rounded-lg bg-slate-800 px-3.5 py-1.5 text-xs font-semibold text-slate-300 hover:bg-slate-700">3. Equipment Borrowing</button>
+          <button type="button" onclick="selectTab(3)" class="tab-btn rounded-lg bg-slate-800 px-3.5 py-1.5 text-xs font-semibold text-slate-300 hover:bg-slate-700">4. Concerns &amp; Reports</button>
+        </div>
+
+        <!-- Viewer -->
+        <div class="space-y-3">
+          <div class="relative overflow-hidden rounded-xl border border-slate-800 bg-slate-950 cursor-pointer" onclick="openZoom()">
+            <img id="viewer-img" src="1.1_2.jpg" alt="Barangay Sta. Lucia Public Portal" class="w-full max-h-[500px] object-contain mx-auto"
+                 onerror="this.style.display='none'; document.getElementById('viewer-fallback').style.display='flex';" />
+            <div id="viewer-fallback" style="display:none" class="h-64 flex-col items-center justify-center p-6 text-center text-xs text-amber-300">
+              <span class="font-semibold" id="fallback-label">Missing 1.1_2.jpg</span>
+              <span>Keep 1.1_2.jpg &ndash; 1.4_2.jpg in the same folder as index.html</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-between gap-4">
+            <p id="viewer-desc" class="text-sm text-slate-300">Landing page with quick actions for borrowing equipment, reserving facilities, submitting concerns, and viewing community events.</p>
+            <button type="button" onclick="openZoom()" class="shrink-0 rounded-lg border border-slate-700 px-3 py-1.5 text-xs text-slate-300 hover:border-sky-400 hover:text-sky-400">Zoom</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="space-y-6">
+      <h2 class="text-2xl font-bold text-white">Certifications &amp; Credentials</h2>
+      <div class="grid gap-6 md:grid-cols-3">
+        <!-- EHE -->
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="space-y-1">
+                <span class="text-xs font-semibold text-sky-400">EC-Council</span>
+                <h3 class="text-lg font-bold text-white">Ethical Hacking Essentials (EHE)</h3>
+                <p class="text-xs text-slate-400">Issued: Dec 10, 2026 &bull; Valid until Dec 9, 2029</p>
+                <p class="text-xs text-slate-500">Cert No: ECC2891075346</p>
+              </div>
+              <button type="button" onclick="openModal('EHE_8564B4DE34FE.png', 'img', 'EC-Council EHE Badge')" class="shrink-0 rounded-xl border border-slate-700 bg-slate-950 p-1.5 hover:border-sky-400" title="Click to view EHE Badge">
+                <img src="EHE_8564B4DE34FE.png" alt="EC-Council EHE Badge" class="h-16 w-16 object-contain" onerror="this.parentElement.style.display='none';" />
+              </button>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="openModal('EHE_8564B4DE34FE.png', 'img', 'EC-Council EHE Badge')" class="rounded-lg border border-slate-700 px-3 py-1.5 text-xs text-slate-300 hover:border-sky-400">View Badge</button>
+            <button type="button" onclick="openModal('ECC-EHE-Certificate.pdf', 'pdf', 'EC-Council Ethical Hacking Essentials (EHE)')" class="rounded-lg bg-sky-500 px-3 py-1.5 text-xs font-semibold text-slate-950 hover:bg-sky-400">Preview PDF</button>
+            <a href="ECC-EHE-Certificate.pdf" download class="rounded-lg border border-slate-700 px-3 py-1.5 text-xs text-slate-300 hover:border-sky-400">Download</a>
+          </div>
+        </div>
+
+        <!-- AWS -->
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="space-y-1">
+                <span class="text-xs font-semibold text-sky-400">AWS Academy</span>
+                <h3 class="text-lg font-bold text-white">Cloud Foundations</h3>
+                <p class="text-xs text-slate-400">Trained Badge</p>
+              </div>
+              <button type="button" onclick="openModal('aws-academy-graduate-cloud-foundations-training-bad.png', 'img', 'AWS Academy Cloud Foundations Badge')" class="shrink-0 rounded-xl border border-slate-700 bg-slate-950 p-1.5 hover:border-sky-400" title="Click to view AWS Badge">
+                <img src="aws-academy-graduate-cloud-foundations-training-bad.png" alt="AWS Academy Cloud Foundations Badge" class="h-16 w-16 object-contain" onerror="this.parentElement.style.display='none';" />
+              </button>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="openModal('aws-academy-graduate-cloud-foundations-training-bad.png', 'img', 'AWS Academy Cloud Foundations Badge')" class="rounded-lg bg-sky-500 px-3 py-1.5 text-xs font-semibold text-slate-950 hover:bg-sky-400">View Badge</button>
+            <a href="aws-academy-graduate-cloud-foundations-training-bad.png" download class="rounded-lg border border-slate-700 px-3 py-1.5 text-xs text-slate-300 hover:border-sky-400">Download</a>
+          </div>
+        </div>
+
+        <!-- SAP -->
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-xs font-semibold text-sky-400">SAP University Alliances / STI</span>
+            <h3 class="text-lg font-bold text-white">SAP S/4HANA (Global Bike)</h3>
+            <p class="text-xs text-slate-400">Modules: SD, MM, PP, FI, CO</p>
+            <p class="text-xs text-slate-500">Jan 20 &ndash; June 7, 2025</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="openModal('INTE1021 4981.pdf', 'pdf', 'SAP S/4HANA Certificate of Participation')" class="rounded-lg bg-sky-500 px-3 py-1.5 text-xs font-semibold text-slate-950 hover:bg-sky-400">Preview PDF</button>
+            <a href="INTE1021 4981.pdf" download class="rounded-lg border border-slate-700 px-3 py-1.5 text-xs text-slate-300 hover:border-sky-400">Download</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="space-y-6">
+      <h2 class="text-2xl font-bold text-white">Technical Skills</h2>
+      <div class="grid gap-6 md:grid-cols-3">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5 space-y-3">
+          <h3 class="text-sm font-semibold text-sky-400">Backend &amp; Databases</h3>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="rounded-md bg-slate-800 px-2.5 py-1">Supabase</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1">PostgreSQL</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1">Java</span>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5 space-y-3">
+          <h3 class="text-sm font-semibold text-sky-400">Frontend &amp; Web</h3>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="rounded-md bg-slate-800 px-2.5 py-1">HTML</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1">CSS</span>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5 space-y-3">
+          <h3 class="text-sm font-semibold text-sky-400">Hosting &amp; Infrastructure</h3>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="rounded-md bg-slate-800 px-2.5 py-1">Cloudflare</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1">cPanel Hosting</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="space-y-4">
+      <h2 class="text-2xl font-bold text-white">Education</h2>
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6">
+        <h3 class="text-lg font-bold text-white">Bachelor of Science in Information Technology</h3>
+        <p class="text-sm text-sky-400">STI College, Philippines</p>
+        <p class="text-xs text-slate-400 mt-1">Expected Graduation: 2027</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="space-y-4 pb-12">
+      <h2 class="text-2xl font-bold text-white">Contact</h2>
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 text-sm text-slate-300 space-y-2">
+        <ul class="list-disc pl-5 space-y-1.5">
+          <li>Email: <a href="mailto:cristianjames0823@gmail.com" class="text-sky-400 hover:underline">cristianjames0823@gmail.com</a></li>
+          <li>Phone: <a href="tel:09913083078" class="text-sky-400 hover:underline">09913083078</a></li>
+          <li>GitHub: <a href="https://github.com/cristian0823" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">https://github.com/cristian0823</a></li>
+          <li>Location: Quezon City, Philippines</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4" onclick="closeModal(event)">
+    <div class="relative w-full max-w-4xl rounded-2xl border border-slate-700 bg-slate-900 p-4 space-y-3" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-2">
+        <h4 id="modal-title" class="text-sm font-semibold text-white">Preview</h4>
+        <button type="button" onclick="forceCloseModal()" class="rounded-lg bg-slate-800 px-3 py-1 text-xs text-slate-300 hover:bg-slate-700">Close</button>
+      </div>
+      <div id="modal-body" class="flex items-center justify-center max-h-[78vh] overflow-auto"></div>
+    </div>
+  </div>
+
+  <script>
+    const slides = [
+      { src: '1.1_2.jpg', desc: 'Landing page with quick actions for borrowing equipment, reserving facilities, submitting concerns, and viewing events.' },
+      { src: '1.2_2.jpg', desc: 'Facility reservation module for booking the Basketball Court and Multi-Purpose Hall (6:00 AM - 11:00 PM) with calendar scheduling.' },
+      { src: '1.3_2.jpg', desc: 'Equipment borrowing catalog showing real-time stock availability (chairs, tables, extension ladders, audio gear) and borrowing history.' },
+      { src: '1.4_2.jpg', desc: 'Concerns & Reports dashboard tracking total, awaiting, and resolved community reports with categorized incident submission.' }
+    ];
+    let currentIndex = 0;
+
+    function selectTab(idx) {
+      currentIndex = idx;
+      const img = document.getElementById('viewer-img');
+      const fallback = document.getElementById('viewer-fallback');
+      const fallbackLabel = document.getElementById('fallback-label');
+      const desc = document.getElementById('viewer-desc');
+      img.style.display = 'block';
+      fallback.style.display = 'none';
+      img.src = slides[idx].src;
+      fallbackLabel.textContent = 'Missing ' + slides[idx].src;
+      desc.textContent = slides[idx].desc;
+
+      document.querySelectorAll('.tab-btn').forEach((btn, i) => {
+        if (i === idx) {
+          btn.className = 'tab-btn rounded-lg bg-sky-500 px-3.5 py-1.5 text-xs font-semibold text-slate-950';
+        } else {
+          btn.className = 'tab-btn rounded-lg bg-slate-800 px-3.5 py-1.5 text-xs font-semibold text-slate-300 hover:bg-slate-700';
+        }
+      });
+    }
+
+    function openZoom() {
+      openModal(slides[currentIndex].src, 'img', slides[currentIndex].src);
+    }
+
+    function openModal(src, type, title) {
+      document.getElementById('modal-title').textContent = title;
+      const body = document.getElementById('modal-body');
+      body.innerHTML = '';
+      if (type === 'pdf') {
+        const frame = document.createElement('iframe');
+        frame.src = src;
+        frame.className = 'w-full h-[72vh] rounded-lg border border-slate-800 bg-white';
+        body.appendChild(frame);
+      } else {
+        const img = document.createElement('img');
+        img.src = src;
+        img.className = 'max-h-[75vh] w-auto rounded-lg object-contain';
+        body.appendChild(img);
+      }
+      const modal = document.getElementById('modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal(e) {
+      if (e.target.id === 'modal') forceCloseModal();
+    }
+
+    function forceCloseModal() {
+      const modal = document.getElementById('modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.getElementById('modal-body').innerHTML = '';
+    }
+  </script>
+</body>
+</html>
